@@ -18,9 +18,25 @@
     <header class="header">
       <div class="container header-container">
         <a href="#" class="logo">
-          <svg width="36" height="24" viewBox="0 0 50 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M18.5 2L3 30H10.5L18.5 15L26.5 30H34L18.5 2Z" stroke="#B88E2F" stroke-width="3.5" stroke-linejoin="round"/>
-            <path d="M31.5 2L16 30H23.5L31.5 15L39.5 30H47L31.5 2Z" stroke="#B88E2F" stroke-width="3.5" stroke-linejoin="round"/>
+          <svg
+            width="36"
+            height="24"
+            viewBox="0 0 50 32"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M18.5 2L3 30H10.5L18.5 15L26.5 30H34L18.5 2Z"
+              stroke="#B88E2F"
+              stroke-width="3.5"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M31.5 2L16 30H23.5L31.5 15L39.5 30H47L31.5 2Z"
+              stroke="#B88E2F"
+              stroke-width="3.5"
+              stroke-linejoin="round"
+            />
           </svg>
           <span>Furniro</span>
         </a>
@@ -31,14 +47,29 @@
           aria-label="Open navigation"
           onclick="openMenu()"
         >
-          <svg class="burger-svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <svg
+            class="burger-svg"
+            width="26"
+            height="26"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
             <line class="line-top" x1="3" y1="6" x2="21" y2="6"></line>
             <line class="line-mid" x1="3" y1="12" x2="21" y2="12"></line>
             <line class="line-bot" x1="3" y1="18" x2="21" y2="18"></line>
           </svg>
         </button>
 
-        <div class="menu-backdrop" id="menu-backdrop" onclick="closeMenu()"></div>
+        <div
+          class="menu-backdrop"
+          id="menu-backdrop"
+          onclick="closeMenu()"
+        ></div>
 
         <div class="nav-content" id="menu">
           <button
@@ -59,27 +90,66 @@
 
           <div class="header-icons">
             <button type="button" aria-label="Account">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
-                <circle cx="12" cy="7" r="4"></circle>
+              <svg
+                width="24"
+                height="19"
+                viewBox="0 0 24 19"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M21 9.33333V3.5H23.3333V10.5H21M21 15.1667H23.3333V12.8333H21M9.33333 10.5C12.4483 10.5 18.6667 12.0633 18.6667 15.1667V18.6667H0V15.1667C0 12.0633 6.21833 10.5 9.33333 10.5ZM9.33333 0C10.571 0 11.758 0.491665 12.6332 1.36683C13.5083 2.242 14 3.42899 14 4.66667C14 5.90434 13.5083 7.09133 12.6332 7.9665C11.758 8.84167 10.571 9.33333 9.33333 9.33333C8.09566 9.33333 6.90867 8.84167 6.0335 7.9665C5.15833 7.09133 4.66667 5.90434 4.66667 4.66667C4.66667 3.42899 5.15833 2.242 6.0335 1.36683C6.90867 0.491665 8.09566 0 9.33333 0M9.33333 12.7167C5.86833 12.7167 2.21667 14.42 2.21667 15.1667V16.45H16.45V15.1667C16.45 14.42 12.7983 12.7167 9.33333 12.7167M9.33333 2.21667C8.68355 2.21667 8.06039 2.47479 7.60092 2.93425C7.14146 3.39372 6.88333 4.01689 6.88333 4.66667C6.88333 5.31645 7.14146 5.93961 7.60092 6.39908C8.06039 6.85854 8.68355 7.11667 9.33333 7.11667C9.98311 7.11667 10.6063 6.85854 11.0657 6.39908C11.5252 5.93961 11.7833 5.31645 11.7833 4.66667C11.7833 4.01689 11.5252 3.39372 11.0657 2.93425C10.6063 2.47479 9.98311 2.21667 9.33333 2.21667V2.21667Z"
+                  fill="black"
+                />
               </svg>
             </button>
             <button type="button" aria-label="Search">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
                 <circle cx="11" cy="11" r="8"></circle>
                 <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
               </svg>
             </button>
             <button type="button" aria-label="Wishlist">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                ></path>
               </svg>
             </button>
             <button type="button" aria-label="Cart">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
                 <circle cx="9" cy="21" r="1"></circle>
                 <circle cx="20" cy="21" r="1"></circle>
-                <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                <path
+                  d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"
+                ></path>
               </svg>
             </button>
           </div>
@@ -346,7 +416,13 @@
           <div class="slide-side">
             <div class="side-img-wrapper">
               <img src="image 1 (1).png" alt="Dining room" />
-              <button class="slider-next-btn" type="button" aria-label="Next slide">›</button>
+              <button
+                class="slider-next-btn"
+                type="button"
+                aria-label="Next slide"
+              >
+                ›
+              </button>
             </div>
             <div class="slider-dots">
               <span class="dot active"></span>
@@ -366,7 +442,11 @@
         <h2>#FuniroFurniture</h2>
       </div>
 
-      <img class="ims container" src="Images.png" alt="Funiro Furniture gallery" />
+      <img
+        class="ims container"
+        src="Images.png"
+        alt="Funiro Furniture gallery"
+      />
     </section>
 
     <!-- Footer -->
@@ -399,7 +479,11 @@
           <div class="footer-newsletter">
             <h4>Newsletter</h4>
             <form class="newsletter-form">
-              <input type="email" placeholder="Enter Your Email Address" required />
+              <input
+                type="email"
+                placeholder="Enter Your Email Address"
+                required
+              />
               <button type="submit">SUBSCRIBE</button>
             </form>
           </div>
