@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Furniro</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="container header-container">
+        <a href="#" class="logo">
+          <svg width="36" height="24" viewBox="0 0 50 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18.5 2L3 30H10.5L18.5 15L26.5 30H34L18.5 2Z" stroke="#B88E2F" stroke-width="3.5" stroke-linejoin="round"/>
+            <path d="M31.5 2L16 30H23.5L31.5 15L39.5 30H47L31.5 2Z" stroke="#B88E2F" stroke-width="3.5" stroke-linejoin="round"/>
+          </svg>
+          <span>Furniro</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Open navigation"
+          onclick="openMenu()"
+        >
+          <svg class="burger-svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line class="line-top" x1="3" y1="6" x2="21" y2="6"></line>
+            <line class="line-mid" x1="3" y1="12" x2="21" y2="12"></line>
+            <line class="line-bot" x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+
+        <div class="menu-backdrop" id="menu-backdrop" onclick="closeMenu()"></div>
+
+        <div class="nav-content" id="menu">
+          <button
+            class="menu-close"
+            type="button"
+            aria-label="Close navigation"
+            onclick="closeMenu()"
+          >
+            &times;
+          </button>
+
+          <nav class="nav">
+            <a href="#home" onclick="closeMenu()">Home</a>
+            <a href="#shop" onclick="closeMenu()">Shop</a>
+            <a href="#about" onclick="closeMenu()">About</a>
+            <a href="#contact" onclick="closeMenu()">Contact</a>
+          </nav>
+
+          <div class="header-icons">
+            <button type="button" aria-label="Account">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+            </button>
+            <button type="button" aria-label="Search">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </button>
+            <button type="button" aria-label="Wishlist">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+              </svg>
+            </button>
+            <button type="button" aria-label="Cart">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="9" cy="21" r="1"></circle>
+                <circle cx="20" cy="21" r="1"></circle>
+                <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="container hero-container">
+        <div class="hero-card">
+          <p class="hero-subtitle">New Arrival</p>
+          <h1>Discover Our<br />New Collection</h1>
+          <p class="hero-text">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit
+            tellus, luctus nec ullamcorper mattis.
+          </p>
+          <a href="#shop" class="btn-primary">BUY NOW</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Browse The Range -->
+    <section class="range-section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <h2>Browse The Range</h2>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </div>
+
+        <div class="range-grid">
+          <div class="range-card">
+            <img src="Mask Group (1).png" alt="Dining" />
+            <h3>Dining</h3>
+          </div>
+          <div class="range-card">
+            <img src="Mask Group (1).png" alt="Living" />
+            <h3>Living</h3>
+          </div>
+          <div class="range-card">
+            <img src="Mask Group (1).png" alt="Bedroom" />
+            <h3>Bedroom</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Products -->
+    <section class="products-section" id="shop">
+      <div class="container">
+        <div class="section-header">
+          <h2>Our Products</h2>
+        </div>
+
+        <div class="products-grid">
+          <div class="product-card">
+            <div class="product-img">
+              <img src="image 1 (1).png" alt="Syltherine" />
+              <span class="badge badge-sale">-30%</span>
+            </div>
+            <div class="product-info">
+              <h3>Syltherine</h3>
+              <p class="product-desc">Stylish cafe chair</p>
+              <div class="product-price">
+                <span class="current">Rp 2.500.000</span>
+                <span class="old">Rp 3.500.000</span>
+              </div>
+            </div>
+            <div class="product-overlay">
+              <button class="btn-add-cart" type="button">Add to cart</button>
+              <div class="overlay-actions">
+                <span>Share</span>
+                <span>Compare</span>
+                <span>Like</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img">
+              <img src="image 1 (1).png" alt="Leviosa" />
+            </div>
+            <div class="product-info">
+              <h3>Leviosa</h3>
+              <p class="product-desc">Stylish cafe chair</p>
+              <div class="product-price">
+                <span class="current">Rp 2.500.000</span>
+              </div>
+            </div>
+            <div class="product-overlay">
+              <button class="btn-add-cart" type="button">Add to cart</button>
+              <div class="overlay-actions">
+                <span>Share</span>
+                <span>Compare</span>
+                <span>Like</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img">
+              <img src="image 1 (1).png" alt="Lolito" />
+              <span class="badge badge-sale">-50%</span>
+            </div>
+            <div class="product-info">
+              <h3>Lolito</h3>
+              <p class="product-desc">Luxury big sofa</p>
+              <div class="product-price">
+                <span class="current">Rp 7.000.000</span>
+                <span class="old">Rp 14.000.000</span>
+              </div>
+            </div>
+            <div class="product-overlay">
+              <button class="btn-add-cart" type="button">Add to cart</button>
+              <div class="overlay-actions">
+                <span>Share</span>
+                <span>Compare</span>
+                <span>Like</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img">
+              <img src="image 1 (1).png" alt="Respira" />
+              <span class="badge badge-new">New</span>
+            </div>
+            <div class="product-info">
+              <h3>Respira</h3>
+              <p class="product-desc">Outdoor bar table and stool</p>
+              <div class="product-price">
+                <span class="current">Rp 500.000</span>
+              </div>
+            </div>
+            <div class="product-overlay">
+              <button class="btn-add-cart" type="button">Add to cart</button>
+              <div class="overlay-actions">
+                <span>Share</span>
+                <span>Compare</span>
+                <span>Like</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img">
+              <img src="image 1 (1).png" alt="Grifo" />
+            </div>
+            <div class="product-info">
+              <h3>Grifo</h3>
+              <p class="product-desc">Night lamp</p>
+              <div class="product-price">
+                <span class="current">Rp 1.500.000</span>
+              </div>
+            </div>
+            <div class="product-overlay">
+              <button class="btn-add-cart" type="button">Add to cart</button>
+              <div class="overlay-actions">
+                <span>Share</span>
+                <span>Compare</span>
+                <span>Like</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img">
+              <img src="image 1 (1).png" alt="Muggo" />
+              <span class="badge badge-new">New</span>
+            </div>
+            <div class="product-info">
+              <h3>Muggo</h3>
+              <p class="product-desc">Small mug</p>
+              <div class="product-price">
+                <span class="current">Rp 150.000</span>
+              </div>
+            </div>
+            <div class="product-overlay">
+              <button class="btn-add-cart" type="button">Add to cart</button>
+              <div class="overlay-actions">
+                <span>Share</span>
+                <span>Compare</span>
+                <span>Like</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img">
+              <img src="image 1 (1).png" alt="Pingky" />
+              <span class="badge badge-sale">-50%</span>
+            </div>
+            <div class="product-info">
+              <h3>Pingky</h3>
+              <p class="product-desc">Cute bed set</p>
+              <div class="product-price">
+                <span class="current">Rp 7.000.000</span>
+                <span class="old">Rp 14.000.000</span>
+              </div>
+            </div>
+            <div class="product-overlay">
+              <button class="btn-add-cart" type="button">Add to cart</button>
+              <div class="overlay-actions">
+                <span>Share</span>
+                <span>Compare</span>
+                <span>Like</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img">
+              <img src="image 1 (1).png" alt="Potty" />
+              <span class="badge badge-new">New</span>
+            </div>
+            <div class="product-info">
+              <h3>Potty</h3>
+              <p class="product-desc">Minimalist flower pot</p>
+              <div class="product-price">
+                <span class="current">Rp 500.000</span>
+              </div>
+            </div>
+            <div class="product-overlay">
+              <button class="btn-add-cart" type="button">Add to cart</button>
+              <div class="overlay-actions">
+                <span>Share</span>
+                <span>Compare</span>
+                <span>Like</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="center-btn">
+          <a href="#" class="btn-outline">Show More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 50+ Beautiful Rooms Inspiration -->
+    <section class="inspiration-section">
+      <div class="container inspiration-container">
+        <div class="inspiration-text">
+          <h2>50+ Beautiful rooms inspiration</h2>
+          <p>
+            Our designer already made a lot of beautiful prototipe of rooms that
+            inspire you
+          </p>
+          <a href="#" class="btn-primary">Explore More</a>
+        </div>
+
+        <div class="inspiration-slider">
+          <div class="slide-main">
+            <img src="Rectangle 24.png" alt="Inner Peace" />
+            <div class="slide-caption">
+              <div class="caption-box">
+                <span>01 — Bed Room</span>
+                <h3>Inner Peace</h3>
+              </div>
+              <button class="caption-arrow" type="button">→</button>
+            </div>
+          </div>
+
+          <div class="slide-side">
+            <div class="side-img-wrapper">
+              <img src="Rectangle 24.png" alt="Dining room" />
+              <button class="slider-next-btn" type="button" aria-label="Next slide">›</button>
+            </div>
+            <div class="slider-dots">
+              <span class="dot active"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- #FuniroFurniture Gallery -->
+    <section class="gallery-section">
+      <div class="section-header">
+        <p class="gallery-subtitle">Share your setup with</p>
+        <h2>#FuniroFurniture</h2>
+      </div>
+
+      <img class="ims container" src="Images.png" alt="Funiro Furniture gallery" />
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <h2>Funiro.</h2>
+            <p>
+              400 University Drive Suite 200 Coral Gables,<br />
+              FL 33134 USA
+            </p>
+          </div>
+
+          <div class="footer-links">
+            <h4>Links</h4>
+            <a href="#home">Home</a>
+            <a href="#shop">Shop</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+          </div>
+
+          <div class="footer-links">
+            <h4>Help</h4>
+            <a href="#">Payment Options</a>
+            <a href="#">Returns</a>
+            <a href="#">Privacy Policies</a>
+          </div>
+
+          <div class="footer-newsletter">
+            <h4>Newsletter</h4>
+            <form class="newsletter-form">
+              <input type="email" placeholder="Enter Your Email Address" required />
+              <button type="submit">SUBSCRIBE</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>2023 furino. All rights reverved</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      function openMenu() {
+        document.getElementById("menu").style.right = "0px";
+        document.getElementById("menu-backdrop").classList.add("is-open");
+      }
+      function closeMenu() {
+        document.getElementById("menu").style.right = "-412px";
+        document.getElementById("menu-backdrop").classList.remove("is-open");
+      }
+    </script>
+  </body>
+</html>
